@@ -1,0 +1,15 @@
+name: retail-forecast
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - duckdb
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - jupyter
+  - ipykernel

@@ -1,0 +1,19 @@
+﻿# Local datasets - never push case data
+data/
+*.duckdb
+*.duckdb.zst
+
+# Python environments and secrets
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
