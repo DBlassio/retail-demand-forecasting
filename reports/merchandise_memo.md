@@ -1,12 +1,13 @@
-# Memo: Focus article × Tops (37 products)
-**Forecast period: September 7–20, 2026**
+# Memo: Focus article × Tops (37 products), forecast for 7–20 September 2026
 
-- **Recommendation: Plan for approximately 1,100 units (79 per day). Do not reduce the forecast further based only on the recent sales decline.** Sales fell 7.1% between the last two periods, but sales on normal days remained almost unchanged. Most of the drop came from having fewer unusually strong sales days. Orders also remained stable, and the latest week showed a recovery. This suggests a slowdown, but not yet a clear drop in underlying demand.
+- **Recommendation: plan about 1,050 units (75/day).** That is 7% below the model forecast (1,125) and 5% below the last two weeks. We cut because of the season, not the recent dip.
 
-- **Main risk: Seasonal demand.** All 37 products are tagged `Summer`. If they are genuinely seasonal products (such as swimwear), demand may decline as summer ends. In the comparable period last year, sales fell by 9.5%. Therefore, approximately 1,000 units is a reasonable downside scenario, although we only have one previous year to compare. We also tested whether reducing forecasts after recent sales declines would have helped in the past. Overall, it did not improve results and sometimes reduced forecasts too much.
+- **Finding 1: the drop is real but broad and mild.** [Fact] Sales fell 7.1% (1,188 → 1,104 units). Clicks fell 6.5%, conversion was flat, and the rest of the catalog fell 10.5%. Our interpretation: Fewer visitors, not a weaker offer.
 
-- **Promotions and other factors.** After the 10% voucher started on September 1, daily sales increased slightly (+1.4%), while revenue per unit fell 8.6%. We have not assumed an additional sales boost from promotions. We should confirm whether the 5% offer planned for September 11–16 is an additional discount. A marketing calendar and more reliable daily stock information would also help explain sales changes.
+- **Finding 2: this is the normal end-of-summer decline.** [Fact] All 37 products are tagged *Summer*. Sales peak in June and fall until December (*Winter*-tagged products do the opposite). Last year, sales fell 9.5% from these weeks into 7–20 September; 34 of 37 products fell. On 15 past forecasts, adjusting for last year's pattern cut error (16.0% → 15.6%) and bias (+4.0% → −0.5%).
 
-- **Cost of getting it wrong.** Based on the assumptions in our analysis, reducing the plan to around 1,026 units when demand remains at 1,104 could mean missing approximately 78 units and 677 in potential profit. On the other hand, keeping the higher plan if demand falls to around 1,000 could leave approximately 105 extra units, with an estimated markdown cost of 391. These are estimates, not guaranteed outcomes.
+- **Main uncertainty.** [Our Interpretation] We have only one past summer, and collection codes are mixed. Knowing what these products are, and whether the 11–16 Sep 5% voucher stacks on the 10% one, would most affect the decision.
 
-**When to review the recommendation:** If sales stay below approximately 70 units per day for a full week, while products remain available and marketing activity is normal, we should reconsider the forecast.
+- **If we are wrong.**  A missed sale costs the profit per unit (8.67); an unsold unit costs a 30% markdown (3.72). If demand stays at the model's 1,125, we lose ≈650 profit; if it falls to the seasonal ~1,000, ≈190 in markdown, versus ≈470 for keeping 1,125.
+
+    - **What would change the plan:** if 7–13 Sep averages 80+ units/day with normal traffic, return to ~1,125; at 70 or fewer, go to ~1,000. If unsold units cannot be carried into next season, plan ~1,010.
