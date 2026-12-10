@@ -3,14 +3,17 @@ name: retail-forecast
 channels:
   - conda-forge
 
+# Package versions are pinned so XGBoost reproduces the submitted numbers.
 dependencies:
-  - python=3.11
+  - python=3.13
   - pip
-  - duckdb
-  - pandas
-  - numpy
-  - matplotlib
-  - scikit-learn
-  - jupyter
-  - ipykernel
-  - xgboost
+  - pip:
+      - duckdb==2.0.1
+      - pandas==3.0.5
+      - numpy==2.5.3
+      - scipy==1.18.1
+      - matplotlib==3.11.2
+      - scikit-learn==1.9.1
+      - xgboost==3.4.1
+      - jupyter
+      - ipykernel
